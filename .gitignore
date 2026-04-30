@@ -1,0 +1,5 @@
+engine/target/
+web/node_modules/
+web/.svelte-kit/
+web/build/
+web/src/lib/wasm/pkg/
